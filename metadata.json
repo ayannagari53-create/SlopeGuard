@@ -1,0 +1,6 @@
+{
+  "name": "LandslideGuard NER - AI Early Warning System",
+  "description": "AI-based early warning and landslide risk monitoring system (SIH26001) for all Indian cities, regions, and states with 3D terrain simulation, interactive GIS mapping, predictive radar, and animated HUD crosshair.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
